@@ -117,10 +117,8 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## OUTPUT
 
-<img width="1600" height="764" alt="WhatsApp Image 2026-12-08 at 15 14 04" src="https://github.com/user-attachments/assets/db5afdd7-7618-4b6f-b069-5cce8a04e2a6" />
-<img width="1600" height="674" alt="WhatsApp Image 2026-12-08 at 15 14 11" src="https://github.com/user-attachments/assets/643c6753-538f-4385-8704-f5e76423b544" />
-<img width="1600" height="472" alt="WhatsApp Image 2026-12-08 at 15 14 12" src="https://github.com/user-attachments/assets/9ebdda4d-7565-48c4-9b63-8387402ea3ff" />
-<img width="1600" height="559" alt="WhatsApp Image 2026-12-08 at 15 14 15" src="https://github.com/user-attachments/assets/728ab906-6ce4-4c09-8e23-bacf14e34471" />
+<img width="1600" height="774" alt="WhatsApp Image 2026-12-08 at 15 14 29" src="https://github.com/user-attachments/assets/d486da00-fcec-4db2-88af-6e820c72600b" />
+
 
 
 ## RESULT
